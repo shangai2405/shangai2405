@@ -75,12 +75,6 @@ Slot-based food ordering system with capacity limits and automated cut-offs. Fea
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shangai2405&show_icons=true&theme=default" alt="GitHub Stats" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shangai2405" alt="GitHub Streak" height="165"/>
-</p>
 
 ---
 
