@@ -13,8 +13,6 @@
 - 🎓 B.Tech Computer Science, Amrita Vishwa Vidyapeetham, Coimbatore (2024–2028) — CGPA 8.16
 - 🔭 Currently building a **distributed SSL/TLS certificate-monitoring platform** listed on **AWS Marketplace**
 - ⚙️ Interested in distributed systems, concurrency, cloud security, and full-stack development
-- 🌱 Sharpening DSA fundamentals — 150+ problems solved on LeetCode (DP, Graphs, Backtracking)
-- 📷 Also into photography and travel content creation on the side
 
 ---
 
