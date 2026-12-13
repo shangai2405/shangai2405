@@ -18,6 +18,33 @@
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+#### ☁️ [AWS Marketplace Plugin — SSL/TLS Certificate Monitoring](https://github.com/shangai2405/AWS-Plugin)
+Built during my NimbusOne internship and shipped as a customer-managed **AWS Marketplace** container product. Scans, monitors and alerts on SSL/TLS certificates across domains and AWS resources (ALB, EC2, CloudFront, ACM) — tracking 50+ domains — with Celery + Redis workers running scheduled scans, expiry tracking and a visual alert-rule builder.
+
+```mermaid
+graph LR
+    UI[React + Tailwind] --> API[FastAPI]
+    API --> DB[(PostgreSQL)]
+    API --> Q[(Redis)]
+    Q --> W[Celery workers]
+    W -->|TLS scans · AWS APIs| AWS[Domains / AWS resources]
+    W --> DB
+```
+
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 #### 💥 [PaYChaO](https://github.com/shangai2405/PaYChaO)
@@ -60,29 +87,6 @@ Razorpay Buildathon (Risk Manager track). XGBoost return/RTO risk model with a *
 ![XGBoost](https://img.shields.io/badge/XGBoost-EB5E28?style=flat-square)
 ![SHAP](https://img.shields.io/badge/SHAP-8A2BE2?style=flat-square)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### 🍱 [SmartCanteen](https://github.com/shangai2405/Canteen-Service-Managemnt)
-Solo-built canteen pre-order PWA: pickup slots with live capacity, QR handover, kitchen live board, Razorpay payments, prepaid wallet, SMS updates and admin sales reports.
-
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-</td>
-<td width="50%" valign="top">
-
-#### 🎙️ [KWS_F401](https://github.com/shangai2405/Tiny-ML-Audio-Detection-in-STM32)
-"GO" / "STOP" keyword spotting running entirely on an **STM32F401** — an int8 DS-CNN in a self-contained C engine (no X-CUBE-AI, no malloc), INMP441 mic in, result on an OLED. Group project.
-
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![STM32](https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white)
-![TinyML](https://img.shields.io/badge/TinyML-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 
 </td>
 </tr>
