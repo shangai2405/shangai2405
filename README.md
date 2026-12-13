@@ -1,35 +1,20 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Shashaank%20MK&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Payments%20reliability%20%E2%80%A2%20Cloud%20security%20%E2%80%A2%20Full-stack&descAlignY=58&descSize=17" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&duration=2600&pause=1000&color=22D3EE&center=true&vCenter=true&width=760&height=55&lines=%3E+Shashaank+MK_;%3E+I+break+payment+integrations+on+purpose_;%3E+Go+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+C_" alt="Shashaank MK"/>
 
-<a href="https://github.com/shangai2405">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=I+break+payment+integrations+on+purpose;Shipped+a+TLS+monitor+to+AWS+Marketplace;Go+%E2%80%A2+TypeScript+%E2%80%A2+Python+%E2%80%A2+C;CS+%40+Amrita+Vishwa+Vidyapeetham" alt="Typing SVG"/>
-</a>
+<img src="./assets/terminal.svg" width="100%" alt="terminal: whoami, focus, a paychaos run and experience log"/>
 
-<br/>
+<br/><br/>
 
-<a href="https://linkedin.com/in/shashaank-mk-ab6a44282"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:mkshashaank425@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<img src="https://komarev.com/ghpvc/?username=shangai2405&style=for-the-badge&color=2c5364&label=Profile+views"/>
+<a href="https://linkedin.com/in/shashaank-mk-ab6a44282"><img src="https://img.shields.io/badge/linkedin-connect-0b1220?style=for-the-badge&logo=linkedin&logoColor=22d3ee&labelColor=0b1220&color=1e293b"/></a>
+<a href="mailto:mkshashaank425@gmail.com"><img src="https://img.shields.io/badge/email-mkshashaank425-0b1220?style=for-the-badge&logo=gmail&logoColor=34d399&labelColor=0b1220&color=1e293b"/></a>
+<img src="https://komarev.com/ghpvc/?username=shangai2405&style=for-the-badge&color=1e293b&label=profile+views"/>
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
-### `$ whoami`
-
-```yaml
-name:      Shashaank MK
-studying:  B.Tech Computer Science @ Amrita Vishwa Vidyapeetham, Coimbatore (2024–2028)
-cgpa:      8.22
-interned:  NimbusOne (SSL/TLS monitoring, AWS Marketplace) · Atozerv India (e-commerce web)
-into:      payment reliability, cloud & TLS security, distributed jobs, on-device ML
-next:      research — aiming for a PhD
-```
-
----
-
-### 🚀 Featured work
+### `~/projects $ ls --featured`
 
 <table>
 <tr>
@@ -103,9 +88,9 @@ Solo-built canteen pre-order PWA: pickup slots with live capacity, QR handover, 
 </tr>
 </table>
 
----
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
-### 💼 Experience
+### `~/experience $ cat log`
 
 **Software Developer Intern · NimbusOne** &nbsp;<sub>Apr 2026 – Jun 2026</sub>
 Worked across the stack of a distributed SSL/TLS certificate-monitoring platform shipped as an **AWS Marketplace** container product, tracking 50+ domains.
@@ -116,9 +101,9 @@ Worked across the stack of a distributed SSL/TLS certificate-monitoring platform
 **Web Developer Intern · Atozerv India Pvt. Ltd.** &nbsp;<sub>Mar 2025 – Nov 2025</sub>
 Full-stack e-commerce web development with HTML, CSS, Bootstrap, PHP and PostgreSQL.
 
----
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
-### 🛠️ Toolbox
+### `~/stack $ tree -L 1`
 
 <div align="center">
 
@@ -129,22 +114,24 @@ Full-stack e-commerce web development with HTML, CSS, Bootstrap, PHP and Postgre
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
-### 📊 GitHub stats
+### `~/stats $ watch -n 1 git`
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=shangai2405&show_icons=true&hide_border=true&theme=tokyonight&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shangai2405&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=shangai2405&show_icons=true&count_private=true&rank_icon=github&bg_color=0b1220&title_color=22d3ee&icon_color=34d399&text_color=e2e8f0&hide_border=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shangai2405&layout=compact&langs_count=8&bg_color=0b1220&title_color=22d3ee&icon_color=34d399&text_color=e2e8f0&hide_border=true" />
 
-<img src="https://streak-stats.demolab.com?user=shangai2405&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=shangai2405&hide_border=true&background=0b1220&ring=22d3ee&fire=34d399&currStreakLabel=22d3ee&sideLabels=e2e8f0&currStreakNum=e2e8f0&sideNums=e2e8f0&dates=64748b&stroke=1e293b" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=shangai2405&bg_color=0b1220&color=94a3b8&line=22d3ee&point=34d399&area=true&area_color=22d3ee&hide_border=true&custom_title=commit%20activity" width="100%"/>
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
-### 🏆 Highlights
+### `~/achievements $ cat highlights.md`
 
 - 🥇 Smart Street Light System — **Top 15 of 180+** at an AIoT hackathon
 - 🇮🇳 Reached **Round 2 of Smart India Hackathon**
@@ -153,6 +140,6 @@ Full-stack e-commerce web development with HTML, CSS, Bootstrap, PHP and Postgre
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=4000&pause=1500&color=64748B&center=true&vCenter=true&width=500&lines=%24+exit+0+%C2%B7+thanks+for+scrolling" />
 
 </div>
