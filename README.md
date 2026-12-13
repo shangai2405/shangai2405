@@ -131,12 +131,7 @@ Full-stack e-commerce web development with HTML, CSS, Bootstrap, PHP and Postgre
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
-### `~/achievements $ cat highlights.md`
 
-- 🥇 Smart Street Light System — **Top 15 of 180+** at an AIoT hackathon
-- 🇮🇳 Reached **Round 2 of Smart India Hackathon**
-- 🏀 Sahodaya basketball **runner-up as team captain**
-- 🧑‍💼 Finance & Logistics Manager, **The Init Club**
 
 <div align="center">
 
