@@ -1,79 +1,158 @@
-<h1 align="center">Hi 👋, I'm Shashaank MK</h1>
-<h3 align="center">Computer Science undergrad building distributed systems & cloud-security tooling</h3>
+<div align="center">
 
-<p align="center">
-  <a href="https://linkedin.com/in/shashaank-mk-ab6a44282"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:mkshashaank425@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Shashaank%20MK&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Payments%20reliability%20%E2%80%A2%20Cloud%20security%20%E2%80%A2%20Full-stack&descAlignY=58&descSize=17" width="100%"/>
+
+<a href="https://github.com/shangai2405">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=I+break+payment+integrations+on+purpose;Shipped+a+TLS+monitor+to+AWS+Marketplace;Go+%E2%80%A2+TypeScript+%E2%80%A2+Python+%E2%80%A2+C;CS+%40+Amrita+Vishwa+Vidyapeetham" alt="Typing SVG"/>
+</a>
+
+<br/>
+
+<a href="https://linkedin.com/in/shashaank-mk-ab6a44282"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:mkshashaank425@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<img src="https://komarev.com/ghpvc/?username=shangai2405&style=for-the-badge&color=2c5364&label=Profile+views"/>
+
+</div>
 
 ---
 
-### 🧑‍💻 About Me
+### `$ whoami`
 
-- 🎓 B.Tech Computer Science, Amrita Vishwa Vidyapeetham, Coimbatore (2024–2028) — CGPA 8.16
-- 🔭 Currently building a **distributed SSL/TLS certificate-monitoring platform** listed on **AWS Marketplace**
-- ⚙️ Interested in distributed systems, concurrency, cloud security, and full-stack development
+```yaml
+name:      Shashaank MK
+studying:  B.Tech Computer Science @ Amrita Vishwa Vidyapeetham, Coimbatore (2024–2028)
+cgpa:      8.22
+interned:  NimbusOne (SSL/TLS monitoring, AWS Marketplace) · Atozerv India (e-commerce web)
+into:      payment reliability, cloud & TLS security, distributed jobs, on-device ML
+next:      research — aiming for a PhD
+```
 
 ---
 
-### 🛠️ Tech Stack
+### 🚀 Featured work
 
-**Languages**
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 💥 [PaYChaO](https://github.com/shangai2405/PaYChaO)
+Chaos testing for **PayPal integrations**. A Go proxy that lets the sandbox process a request, throws the response away with a real TCP reset, then flags any retry that would charge, refund or pay out twice.
+
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![stdlib only](https://img.shields.io/badge/deps-stdlib%20only-555?style=flat-square)
+![CI](https://img.shields.io/badge/CI-GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+#### 🛡️ [PayGuard](https://github.com/shangai2405/payguard)
+A **Bitbucket Cloud Forge app** (Atlassian Codegeist 2026, team entry) that reviews payment PRs for missing idempotency keys, unsigned webhooks, float money, no-timeout calls and more — with a merge check that can block risky merges.
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Atlassian Forge](https://img.shields.io/badge/Forge-0052CC?style=flat-square&logo=atlassian&logoColor=white)
+![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?style=flat-square&logo=bitbucket&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🔍 [Agent BRON](https://github.com/shangai2405/Agent_BRON)
+Passive domain security analysis: fingerprints server tech, pulls matching CVEs from NVD, maps them to CWE / CAPEC / ATT&CK via BRON, and scores against NIST 800-53, CIS and OWASP Top 10.
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![ArangoDB](https://img.shields.io/badge/ArangoDB-DDE072?style=flat-square&logo=arangodb&logoColor=black)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 
-**Frontend**
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+</td>
+<td width="50%" valign="top">
 
-**Backend & Distributed Systems**
+#### 📉 [Return-Risk Scorer](https://github.com/shangai2405/Return-Risk-Scorer)
+Razorpay Buildathon (Risk Manager track). XGBoost return/RTO risk model with a **cost-optimised decision threshold** and SHAP explanations for every hold-or-approve decision. [Live demo →](https://shangai2405.github.io/Return-Risk-Scorer/)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-EB5E28?style=flat-square)
+![SHAP](https://img.shields.io/badge/SHAP-8A2BE2?style=flat-square)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🍱 [SmartCanteen](https://github.com/shangai2405/Canteen-Service-Managemnt)
+Solo-built canteen pre-order PWA: pickup slots with live capacity, QR handover, kitchen live board, Razorpay payments, prepaid wallet, SMS updates and admin sales reports.
+
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-
-**Cloud & DevOps**
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-
-**Databases**
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
-**Tools**
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+</td>
+<td width="50%" valign="top">
 
----
+#### 🎙️ [KWS_F401](https://github.com/shangai2405/Tiny-ML-Audio-Detection-in-STM32)
+"GO" / "STOP" keyword spotting running entirely on an **STM32F401** — an int8 DS-CNN in a self-contained C engine (no X-CUBE-AI, no malloc), INMP441 mic in, result on an OLED. Group project.
 
-### 🚀 Featured Projects
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![STM32](https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white)
+![TinyML](https://img.shields.io/badge/TinyML-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 
-**[AWS Marketplace Plugin — SSL/TLS Certificate Monitoring](#)**
-Deployable certificate-monitoring plugin automating discovery, tracking, and alerting for 50+ domains via Amazon ACM. Built with a Celery + Redis worker pool for concurrent TLS handshake scans, ScoutSuite for automated AWS compliance auditing, and a threshold-based alerting engine dispatching HTML emails via SMTP.
-`React` `Tailwind CSS` `FastAPI` `PostgreSQL` `Celery` `Redis` `AWS EC2` `Nginx` `ScoutSuite`
-
-**[Canteen Management & Pre-Booking System](#)**
-Slot-based food ordering system with capacity limits and automated cut-offs. Features an OOP-based order-lifecycle state machine (Preordered → Preparing → Ready → Collected → No Show), a relational MySQL schema with FK/ENUM integrity, and real-time order tracking via AJAX polling with QR-based pickup verification.
-`HTML` `React` `JavaScript` `PHP` `MySQL`
+</td>
+</tr>
+</table>
 
 ---
 
 ### 💼 Experience
 
-- **Software Developer Intern, NimbusOne** (Apr 2026 – Jun 2026) — Architected a distributed certificate-monitoring backend, built an async multi-worker task layer with Celery/Redis, integrated ScoutSuite compliance checks, and administered a self-hosted GitLab server. Shipped a plugin to AWS Marketplace approval.
-- **Web Developer Intern, Atozerv India Pvt. Ltd.** (Mar 2025 – Nov 2025) — Built database-driven e-commerce modules using PHP, MySQL, and React across catalog, order, and admin workflows.
+**Software Developer Intern · NimbusOne** &nbsp;<sub>Apr 2026 – Jun 2026</sub>
+Worked across the stack of a distributed SSL/TLS certificate-monitoring platform shipped as an **AWS Marketplace** container product, tracking 50+ domains.
+- Frontend in React + TypeScript + Tailwind: certificate/inventory tables, the alerts visual rule builder, dashboard with a region map
+- FastAPI backend APIs and Celery + Redis scan jobs on PostgreSQL
+- Dockerfiles / Compose, Nginx, GitLab CI pipelines, deploying and debugging on EC2
+
+**Web Developer Intern · Atozerv India Pvt. Ltd.** &nbsp;<sub>Mar 2025 – Nov 2025</sub>
+Full-stack e-commerce web development with HTML, CSS, Bootstrap, PHP and PostgreSQL.
 
 ---
 
+### 🛠️ Toolbox
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=go,ts,js,py,c,cpp,php&theme=dark" /><br/>
+<img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap,vite,nodejs,fastapi,flask&theme=dark" /><br/>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,aws,docker,nginx,linux&theme=dark" /><br/>
+<img src="https://skillicons.dev/icons?i=git,github,gitlab,githubactions,bitbucket&theme=dark" />
+
+</div>
 
 ---
 
-<p align="center">📫 Reach me at <b>mkshashaank425@gmail.com</b></p>
+### 📊 GitHub stats
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=shangai2405&show_icons=true&hide_border=true&theme=tokyonight&count_private=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shangai2405&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" />
+
+<img src="https://streak-stats.demolab.com?user=shangai2405&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+### 🏆 Highlights
+
+- 🥇 Smart Street Light System — **Top 15 of 180+** at an AIoT hackathon
+- 🇮🇳 Reached **Round 2 of Smart India Hackathon**
+- 🏀 Sahodaya basketball **runner-up as team captain**
+- 🧑‍💼 Finance & Logistics Manager, **The Init Club**
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%"/>
+
+</div>
